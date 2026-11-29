@@ -1,5 +1,5 @@
 def collectByte(PPrompt: str) -> int:
-    Value = int(input(PPrompt))  # برای "hello" یا "3.14" ValueError می‌دهد
+    Value = int(input(PPrompt))  
     if Value < 0 or Value > 255:
         raise ValueError("Out of range")
     return Value
